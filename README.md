@@ -1,9 +1,7 @@
 # NomOS Assets
 
 This is the public distribution repository for finished, approved NomOS
-artwork. Only distributable assets, runtime metadata, licensing, consumer
-documentation and packaging belong here. Keep all development and review
-material private, including on branches and in pull requests.
+artwork. [REPOSITORY.md](REPOSITORY.md) defines what belongs here.
 
 Existing consumers can read `themes/<slug>/backgrounds/` unchanged.
 Atmosphere lives separately under `atmosphere/delivery/`. The pinned input
