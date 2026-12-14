@@ -1,0 +1,68 @@
+{
+  "keys": [
+    "dawn",
+    "midday",
+    "golden",
+    "twilight",
+    "midnight"
+  ],
+  "families": {
+    "boreal": {
+      "dawn": {
+        "zenith": "#626da3",
+        "horizon": "#ffd7bc",
+        "light": "#ffdec5",
+        "haze": "#c396ac",
+        "ridge": "#685e86",
+        "depth": "#242946",
+        "reflection": "#ffe5bc",
+        "water": "#897e9f",
+        "prism": "#d9bfea"
+      },
+      "midday": {
+        "zenith": "#5583b7",
+        "horizon": "#edf7fa",
+        "light": "#fffbef",
+        "haze": "#abc6de",
+        "ridge": "#4b6c9a",
+        "depth": "#1d324e",
+        "reflection": "#e2faff",
+        "water": "#5984ad",
+        "prism": "#97dae4"
+      },
+      "golden": {
+        "zenith": "#596396",
+        "horizon": "#ffce9b",
+        "light": "#ffb978",
+        "haze": "#be8695",
+        "ridge": "#685783",
+        "depth": "#272542",
+        "reflection": "#ffe3a6",
+        "water": "#767096",
+        "prism": "#f5b3c5"
+      },
+      "twilight": {
+        "zenith": "#222d5c",
+        "horizon": "#e69fb6",
+        "light": "#cdacfa",
+        "haze": "#926ea7",
+        "ridge": "#504981",
+        "depth": "#121936",
+        "reflection": "#cfb1f7",
+        "water": "#474b89",
+        "prism": "#90d4d7"
+      },
+      "midnight": {
+        "zenith": "#090e23",
+        "horizon": "#345683",
+        "light": "#71c7bb",
+        "haze": "#384a79",
+        "ridge": "#293357",
+        "depth": "#080f21",
+        "reflection": "#9afbd4",
+        "water": "#19375b",
+        "prism": "#a28bfc"
+      }
+    }
+  }
+}

@@ -48,3 +48,33 @@ copyright protection in every jurisdiction.
 An asset may be marked **VERIFIED** only when its redistribution basis is
 written in the row above. If that basis cannot be established, replace or
 remove the asset before distribution.
+
+## Atmosphere
+
+The NomOS project owns the original programs and recipes in `atmosphere/`.
+The maintainer approved publication of the recovered drawing program and
+recipes under the repository [MIT licence](LICENSE). The same terms apply
+to the original prints and derivatives to the extent rights subsist.
+The [catalogue](artwork.json) identifies each export and preview by SHA-256.
+The [source hashes](atmosphere/masters/originals.sha256) bind the four inputs.
+
+### Inlet
+
+**VERIFIED** · NomOS original. The archived Inlet and Ebb exports match the
+two verified Standard files above byte for byte. The recovered drawing
+program in `masters/print.js` adds a sky separation. Its Inlet and Ebb
+render paths are unchanged. The Inlet series and its previews derive from
+these plates and the lighting recipe. The two Standard previews derive
+from the existing approved WebPs. The Inlet region mask derives from Inlet.
+
+### Crystal
+
+**VERIFIED** · NomOS relighting of the verified Boreal Dawn 1 and Boreal 1
+prints above, including the corresponding previews and region mask. The
+originals' recorded generation history and terms apply.
+
+### Pass
+
+**VERIFIED** · NomOS original. The mountain and lake prints and previews
+derive from the seeded paths in `atmosphere/source/pass.cpp` and the five
+palettes in `atmosphere/masters/pass.json`.

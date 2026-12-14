@@ -1,29 +1,24 @@
 # NomOS Assets
 
-Non-code assets used by NomOS live here so product source changes do not have
-to carry large binary files through the main repository.
-
-## Layout
-
-```text
-themes/
-└── <theme-slug>/
-    └── backgrounds/
-        └── ...
-```
-
-Future asset families may get their own top-level directories (for example
-branding or media), but product code should consume them through stable,
-documented paths rather than depending on an ad-hoc repository layout.
+Official NomOS wallpapers, editable artwork and offline production recipes.
+[Production standard](ARTWORK.md) · [Catalogue](artwork.json) · [Atmosphere](atmosphere/README.md)
 
 ## Product integration
 
-The NomOS product repository consumes this repository as a pinned non-flake
-input. Theme metadata and behaviour remain product code; this repository owns
-only the binary/content assets.
+Existing consumers can keep reading `themes/<slug>/backgrounds/` unchanged.
+Atmosphere lives separately under `atmosphere/delivery/`. The pinned input
+also exposes these outputs on x86_64-linux and aarch64-linux.
 
-A product checkout must continue to build deterministically from the exact
-revision recorded in its lock file.
+| Package | Contents |
+|---|---|
+| standard | Current family backgrounds under the original themes paths |
+| atmosphere | All three five-moment series and small native previews |
+| manifest | Full version 1 JSON catalogue, also exposed as lib.artwork |
+
+Both image packages have a scoped artwork.json and notices at their root.
+NomOS provides image URLs and metadata to the native UI, manages opt-in
+scheduling and applies the selected file locally. No rendering tools or
+network requests are needed to select a wallpaper.
 
 ## Licensing and provenance
 
