@@ -40,8 +40,6 @@ copyright protection in every jurisdiction.
 | `themes/kiln/backgrounds/Kiln 1.jpg` | Generated with Google Gemini using a personal Google AI Pro account | NomOS project; Google states it does not claim ownership of original generated content | Repository MIT licence, to the extent copyright/IP rights subsist | **VERIFIED** |
 | `themes/kiln/backgrounds/Kiln 2.png` | Generated with Google Gemini using a personal Google AI Pro account | NomOS project; Google states it does not claim ownership of original generated content | Repository MIT licence, to the extent copyright/IP rights subsist | **VERIFIED** |
 | `themes/kiln/backgrounds/Kiln 3.png` | Generated with Google Gemini using a personal Google AI Pro account | NomOS project; Google states it does not claim ownership of original generated content | Repository MIT licence, to the extent copyright/IP rights subsist | **VERIFIED** |
-| `themes/summer-day/backgrounds/Summer Day 1.jpg` | Generated with Google Gemini using a personal Google AI Pro account | NomOS project; Google states it does not claim ownership of original generated content | Repository MIT licence, to the extent copyright/IP rights subsist | **VERIFIED** |
-| `themes/summer-night/backgrounds/Summer Night 1.jpg` | Generated with Google Gemini using a personal Google AI Pro account | NomOS project; Google states it does not claim ownership of original generated content | Repository MIT licence, to the extent copyright/IP rights subsist | **VERIFIED** |
 
 ## Review rule
 

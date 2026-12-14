@@ -1,0 +1,74 @@
+name: distribution
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  distribution:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Every commit contains only catalogued artwork and its notices
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          python3 - <<'EOF'
+          import hashlib, json, os, subprocess, sys
+
+          FIXED = {"README.md", "LICENSE", "PROVENANCE.md", "artwork.json",
+                   "flake.nix", "flake.lock", ".github/workflows/distribution.yml"}
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          def listed(catalogue):
+              files = {}
+              for item in catalogue["artwork"]:
+                  files[item["path"]] = item["sha256"]
+                  if "preview" in item:
+                      files[item["preview"]["path"]] = item["preview"]["sha256"]
+              for preview in catalogue.get("standardPreviews", {}).values():
+                  files[preview["path"]] = preview["sha256"]
+              return files
+
+          head, base = os.environ["HEAD"], os.environ.get("BASE")
+          revisions = git("rev-list", f"{base}..{head}").decode().split() if base else []
+          problems = []
+          for revision in revisions or [head]:
+              catalogue = json.loads(git("show", f"{revision}:artwork.json"))
+              allowed = FIXED | set(listed(catalogue))
+              for row in git("ls-tree", "-r", "-z", revision).decode().split("\0"):
+                  if not row:
+                      continue
+                  meta, path = row.split("\t", 1)
+                  if path not in allowed:
+                      problems.append(f"{revision[:9]}: not in the catalogue: {path}")
+                  elif not meta.startswith("100644 blob "):
+                      problems.append(f"{revision[:9]}: not a plain file: {path}")
+
+          catalogue = json.loads(git("show", f"{head}:artwork.json"))
+          provenance = git("show", f"{head}:PROVENANCE.md").decode()
+          for path, digest in listed(catalogue).items():
+              try:
+                  data = git("show", f"{head}:{path}")
+              except subprocess.CalledProcessError:
+                  problems.append(f"catalogued file is missing: {path}")
+                  continue
+              if hashlib.sha256(data).hexdigest() != digest:
+                  problems.append(f"digest differs from the catalogue: {path}")
+          for item in catalogue["artwork"]:
+              if item["kind"] == "standard" and item["path"] not in provenance:
+                  problems.append(f"no provenance entry: {item['path']}")
+
+          if problems:
+              sys.exit("\n".join(problems))
+          print(f"{len(revisions) or 1} commit(s) checked.")
+          EOF
