@@ -20,7 +20,7 @@ arrives here finished.
 - `LICENSE` and `PROVENANCE.md`. Every image has a provenance entry before
   it is added.
 - Packaging (`flake.nix`, `flake.lock`), the distribution check, and the
-  short documents `README.md`, `REPOSITORY.md` and `AGENTS.md`.
+  short documents `README.md` and `REPOSITORY.md`.
 
 ## Does not belong here
 

@@ -23,7 +23,7 @@ jobs:
           python3 - <<'EOF'
           import hashlib, json, os, subprocess, sys
 
-          FIXED = {"README.md", "REPOSITORY.md", "AGENTS.md", "LICENSE",
+          FIXED = {"README.md", "REPOSITORY.md", "LICENSE",
                    "PROVENANCE.md", "artwork.json", "flake.nix", "flake.lock",
                    ".github/workflows/distribution.yml"}
 
