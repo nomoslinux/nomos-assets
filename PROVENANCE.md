@@ -66,3 +66,16 @@ above. Their recorded generation history and terms apply.
 ### Pass
 
 **VERIFIED** · NomOS project. Original mountain and lake series.
+
+## Daybreak
+
+**VERIFIED** · Daybreak is original NomOS artwork. The NomOS project
+created the application illustrations and numeral paths with OpenAI Codex.
+The rights holder has authorised these finished PNGs for redistribution
+under the [MIT licence](LICENSE) to the extent rights subsist.
+
+This covers all seven sizes for each of NomCalc, NomCal, NomBooks, NomBot,
+NomConnect, NomHelm, Time Vault and Doctor under `share/icons/hicolor/`,
+and the 31 alternate NomCal faces under `share/nomos/daybreak/calendar/`.
+Each file has an individual digest in [the catalogue](artwork.json) under
+the `applications` kind.

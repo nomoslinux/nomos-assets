@@ -31,6 +31,7 @@
             '';
         in {
           standard = bundle "standard";
+          applications = bundle "applications";
           atmosphere = bundle "atmosphere";
           manifest = pkgs.writeText "nomos-artwork-v1.json" (builtins.toJSON catalogue);
         });
