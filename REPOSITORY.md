@@ -40,7 +40,7 @@ commit, not only the last one.
 
 nixpkgs only, for packaging. Nothing here may depend on a renderer, a
 studio tool or another repository. Consumers pin an exact commit and read
-only the `standard`, `atmosphere` and `manifest` packages or
+only the `standard`, `atmosphere`, `applications` and `manifest` packages or
 `themes/<slug>/backgrounds/`.
 
 ## Canonical for
